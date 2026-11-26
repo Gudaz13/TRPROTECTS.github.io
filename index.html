@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0d16" />
+  <title>NEXORA STORE — Digital Gaming Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="announcement">✦ NEXORA STORE — ร้านค้าดิจิทัล เปิดให้บริการตลอด 24 ชั่วโมง ✦</div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">N</span><span>NEXORA<span class="brand-light"> STORE</span><small>DIGITAL GOODS MARKET</small></span></a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="เปิดเมนู">☰</button>
+    <nav id="mainNav">
+      <a class="active" href="#home">หน้าหลัก</a><a href="#products">สินค้าทั้งหมด</a><a href="#categories">หมวดหมู่</a><a href="#howto">วิธีสั่งซื้อ</a>
+    </nav>
+    <div class="top-actions"><button class="ghost-btn" id="loginBtn">เข้าสู่ระบบ</button><button class="cart-btn" id="cartBtn">ตะกร้า <b id="cartCount">0</b></button></div>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> YOUR DIGITAL WORLD STARTS HERE</div>
+        <h1>อัปเกรดประสบการณ์<br><span>ให้เหนือไปอีกขั้น</span></h1>
+        <p>NEXORA STORE แหล่งรวมสินค้าและบริการดิจิทัล คัดสรรรายการคุณภาพ พร้อมดูแลทุกคำสั่งซื้ออย่างใส่ใจ</p>
+        <div class="hero-actions"><a class="primary-btn" href="#products">เลือกชมสินค้า <span>↗</span></a><a class="text-link" href="#howto">วิธีการสั่งซื้อ →</a></div>
+        <div class="hero-trust"><span>✓ สั่งซื้อสะดวก</span><span>✓ มีทีมดูแล</span><span>✓ ตรวจสอบรายการได้</span></div>
+      </div>
+      <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-core"><div class="core-symbol">N</div><span>LEVEL UP<br>YOUR PLAY</span></div><div class="float-card fc-one">✦ <b>FAST</b><small>PROCESSING</small></div><div class="float-card fc-two">◈ <b>SECURE</b><small>CHECKOUT</small></div></div>
+    </section>
+
+    <section class="stats wrap">
+      <div><strong>24/7</strong><span>พร้อมให้บริการ</span></div><div><strong id="productStat">08</strong><span>รายการสินค้า</span></div><div><strong>100%</strong><span>ใส่ใจทุกคำสั่งซื้อ</span></div><div><strong>∞</strong><span>ประสบการณ์ใหม่</span></div>
+    </section>
+
+    <section class="section wrap" id="categories">
+      <div class="section-heading"><div><div class="eyebrow">BROWSE BY TYPE</div><h2>เลือกตามหมวดหมู่</h2></div><span class="muted">ค้นหาสิ่งที่ใช่ได้ง่ายขึ้น</span></div>
+      <div class="category-grid">
+        <button class="category-card cat-purple" data-category="มือถือ"><span class="cat-icon">▣</span><b>มือถือ</b><small>Mobile & Apps</small><span class="cat-arrow">↗</span></button>
+        <button class="category-card cat-blue" data-category="คอมพิวเตอร์"><span class="cat-icon">⌘</span><b>คอมพิวเตอร์</b><small>PC & Desktop</small><span class="cat-arrow">↗</span></button>
+        <button class="category-card cat-pink" data-category="ไอดีและโค้ด"><span class="cat-icon">◇</span><b>ไอดีและโค้ด</b><small>Accounts & Codes</small><span class="cat-arrow">↗</span></button>
+        <button class="category-card cat-green" data-category="บริการดิจิทัล"><span class="cat-icon">✧</span><b>บริการดิจิทัล</b><small>Digital Services</small><span class="cat-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="section wrap" id="products">
+      <div class="section-heading"><div><div class="eyebrow">OUR COLLECTION</div><h2>สินค้าแนะนำ</h2><p class="muted">เลือกชมสินค้าและรายละเอียดก่อนสั่งซื้อ</p></div><div class="product-tools"><input id="searchInput" type="search" placeholder="ค้นหาสินค้า..." /><select id="sortSelect"><option value="featured">แนะนำ</option><option value="low">ราคาต่ำไปสูง</option><option value="high">ราคาสูงไปต่ำ</option></select></div></div>
+      <div class="filter-row"><button class="filter active" data-filter="ทั้งหมด">ทั้งหมด</button><button class="filter" data-filter="มือถือ">มือถือ</button><button class="filter" data-filter="คอมพิวเตอร์">คอมพิวเตอร์</button><button class="filter" data-filter="ไอดีและโค้ด">ไอดีและโค้ด</button><button class="filter" data-filter="บริการดิจิทัล">บริการดิจิทัล</button></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="how-section" id="howto"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">SIMPLE CHECKOUT</div><h2>สั่งซื้อง่ายใน 3 ขั้นตอน</h2></div><span class="muted">ไม่กี่ขั้นตอนก็เริ่มต้นได้</span></div><div class="steps"><div class="step"><span>01</span><h3>เลือกสินค้า</h3><p>เลือกดูสินค้าและอ่านรายละเอียดให้ครบถ้วน</p></div><div class="step"><span>02</span><h3>ยืนยันคำสั่งซื้อ</h3><p>เพิ่มสินค้าลงตะกร้าและกรอกข้อมูลติดต่อ</p></div><div class="step"><span>03</span><h3>รอการตรวจสอบ</h3><p>เก็บเลขคำสั่งซื้อไว้เพื่อติดตามสถานะ</p></div></div></div></section>
+
+    <section class="cta wrap"><div><div class="eyebrow">NEED A HAND?</div><h2>มีคำถามก่อนสั่งซื้อไหม?</h2><p>ทีมงานพร้อมช่วยแนะนำและตอบข้อสงสัยของคุณ</p></div><a class="primary-btn" href="mailto:hello@nexora.example">ติดต่อทีมงาน ↗</a></section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><a class="brand" href="#"><span class="brand-mark">N</span><span>NEXORA<span class="brand-light"> STORE</span><small>DIGITAL GOODS MARKET</small></span></a><p>© <span id="year"></span> NEXORA STORE. All rights reserved.</p><div><a href="#howto">วิธีสั่งซื้อ</a><a href="#products">สินค้า</a></div></div></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cartDrawer"><div class="drawer-head"><div><small>YOUR SELECTION</small><h2>ตะกร้าสินค้า</h2></div><button class="close" data-close>×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-bottom"><div class="total-line"><span>ยอดรวม</span><strong id="cartTotal">฿0.00</strong></div><button class="primary-btn full" id="checkoutBtn">ดำเนินการสั่งซื้อ →</button><p class="tiny muted">ตัวอย่างนี้ยังไม่เชื่อมต่อระบบรับชำระเงินจริง</p></div></aside>
+
+  <div class="modal" id="checkoutModal"><button class="close modal-close" data-close>×</button><div class="eyebrow">ORDER DETAILS</div><h2>ยืนยันคำสั่งซื้อ</h2><p class="muted">กรอกข้อมูลสำหรับติดต่อกลับ</p><form id="checkoutForm"><label>ชื่อผู้สั่งซื้อ<input name="name" required placeholder="ชื่อของคุณ"></label><label>อีเมลหรือช่องทางติดต่อ<input name="contact" required placeholder="อีเมล / LINE ID"></label><label>หมายเหตุ (ถ้ามี)<textarea name="note" rows="3" placeholder="รายละเอียดเพิ่มเติม"></textarea></label><div class="checkout-total"><span>ยอดรวม</span><b id="checkoutTotal">฿0.00</b></div><button class="primary-btn full" type="submit">สร้างคำสั่งซื้อ</button></form></div>
+
+  <div class="modal small-modal" id="loginModal"><button class="close modal-close" data-close>×</button><div class="eyebrow">MEMBER AREA</div><h2>เข้าสู่ระบบ</h2><p class="muted">เดโมหน้าสมาชิก — ยังไม่มีระบบบัญชีจริง</p><form id="loginForm"><label>อีเมล<input type="email" required placeholder="you@example.com"></label><label>รหัสผ่าน<input type="password" required placeholder="••••••••"></label><button class="primary-btn full" type="submit">เข้าสู่ระบบ (ตัวอย่าง)</button></form></div>
+
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
